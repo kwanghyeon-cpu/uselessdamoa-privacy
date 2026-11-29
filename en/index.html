@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Useless Collection</title>
+<!-- Same content as docs/privacy-policy-en.md; change both together. -->
+<style>
+  :root { --paper:#E6EAEE; --card:#FFFFFF; --ink:#1C2128; --soft:#677180; --rule:#D2D8DE; --accent:#C99A00; }
+  @media (prefers-color-scheme: dark) { :root { --paper:#14171B; --card:#1F242A; --ink:#ECEFF2; --soft:#98A1AC; --rule:#323941; --accent:#FFCF33; } }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:20px; margin:32px 0 8px; border-bottom:2px solid var(--accent); padding-bottom:4px; }
+  .date { color:var(--soft); margin:0 0 24px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; background:var(--card); }
+  th, td { border-bottom:1px dashed var(--rule); padding:8px 6px; text-align:left; vertical-align:top; }
+  th { color:var(--soft); font-weight:600; }
+  a { color:var(--accent); }
+  .wrap { overflow-x:auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>Useless Collection — Privacy Policy</h1>
+<p class="date">Effective: November 29, 2026 · <a href="../">한국어</a></p>
+<p>Useless Collection ("the app", 쓸모없음 다모아 in Korean) has <strong>no sign-up and does not collect anything that identifies you</strong>, such as your name, contact details or location. The only things the app sends to the developer's server (Google Firebase) are the <strong>anonymous numbers and timestamps</strong> listed in section 1. The banner ad at the bottom of the screen is served by Google AdMob; what Google processes for it is described in section 3.</p>
+<h2>1. What the app handles and why</h2>
+<div class="wrap"><table>
+<tr><th>Information</th><th>Purpose</th><th>Where it is kept</th></tr>
+<tr><td>Your rock and cricket, fortune/cloud/sigh collections, badges, personal records, number of visits and time spent in the app</td><td>Showing each feature</td><td>Only on your device. Never sent anywhere</td></tr>
+<tr><td>Touches inside the app (how far your finger moved, number of taps)</td><td>The "Pointless Stats" screen</td><td>Only daily totals, on your device. Touch positions and touches in other apps are not recorded. Never sent anywhere</td></tr>
+<tr><td>How many times you press "The Button That Does Nothing"</td><td>The worldwide press count</td><td>Only the number of presses is added to a shared counter in the developer's Firebase (Google Cloud Firestore, Seoul region). Who pressed is not stored</td></tr>
+<tr><td>Your "Do Nothing" time (seconds)</td><td>Showing the world record</td><td>The number is saved to Firebase only when it beats the world record. Who set it is not stored</td></tr>
+<tr><td>Presses made today</td><td>Today's world goal</td><td>The same presses are also added to a shared counter for the day (UTC). Who pressed is not stored</td></tr>
+<tr><td>The fact that you are doing nothing right now</td><td>Showing how many people are doing nothing with you</td><td>While you are doing it, one document with a random ID holds only the server time; it is deleted when you stop. No name or device information. A document left behind by a crash stops being counted after 75 seconds</td></tr>
+<tr><td>Your Useless Year recap card</td><td>Showing your year as one picture</td><td>Drawn on your device only. It goes only to the app you choose with "Send the card", never to the developer</td></tr>
+</table></div>
+<p>The app does not collect your name, phone number, email address, location or contacts, and uses no analytics tools. There is no way for users to see each other's content.</p>
+<h2>2. Device permissions</h2>
+<div class="wrap"><table>
+<tr><th>Permission</th><th>Why</th></tr>
+<tr><td>Internet</td><td>To send and receive the worldwide press count, the world record and the number of people doing nothing, to load banner ads, and to load the list of the developer's other apps</td></tr>
+<tr><td>Notifications</td><td>For occasional alerts like "Something happened to your rock" and rare cloud alerts (can be turned off on the cloud screen). The app works the same if you decline</td></tr>
+<tr><td>Advertising ID</td><td>Used by Google AdMob to show ads and measure them (added by the ads SDK)</td></tr>
+</table></div>
+<p>No other permissions (location, contacts, camera, microphone, photos, etc.) are requested.</p>
+<h2>3. Information sent to outside services</h2>
+<ul>
+<li><strong>Google Firebase (Cloud Firestore)</strong>: stores and returns the press counts (total and today), the world record number and the "doing nothing now" documents from section 1. Your device's IP address reaches Google in the process and is handled under the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+<li><strong>Ads (Google AdMob)</strong>: a Google AdMob banner is shown at the bottom of the screen. To show ads and prevent invalid clicks, Google may collect the advertising ID, IP address and device and app information, handled under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can turn off personalized ads or delete your advertising ID in your phone's settings (Settings &gt; Google &gt; Ads). In regions that require consent, such as the EEA and the UK, Google's consent form appears before ads are shown, and you can change your choice at any time with "Ad settings" at the bottom of the home screen.</li>
+<li><strong>The developer's other apps (GitHub Pages)</strong>: once a day the app downloads the list of the developer's other apps and their icons from kwanghyeon-cpu.github.io (GitHub Pages), for "Curious about useful ones too?" on the home screen. Only a file request is sent; your IP address reaches GitHub in the process and is handled under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Tapping an app in the list opens Google Play or that app's web page.</li>
+</ul>
+<p>The sigh and cricket sounds are built into the app or generated on your device. The app does not record audio.</p>
+<p>The <strong>web version</strong> (<a href="https://kwanghyeon-cpu.github.io/uselessdamoa/">kwanghyeon-cpu.github.io/uselessdamoa</a>) works the same way: it sends only press counts, the world record number and the "doing nothing now" documents to the same Firebase (and loads the list of the developer's other apps from the same site once a day). Everything else stays in your browser (localStorage). The web version has no ads and no notifications; the recap card is drawn in your browser and goes only where you choose.</p>
+<h2>4. Retention and deletion</h2>
+<p>Everything stored on your device is deleted when you uninstall the app or clear its data in your phone's settings. If Google backup is on, your app records may be included in your Google account backup. The press counts and world record in Firebase are anonymous numbers that cannot be linked to anyone, so they cannot be deleted per user; they are kept while the app is running. "Doing nothing now" documents are deleted when you stop; one left behind by a crash contains nothing but a timestamp. Daily press counts are likewise kept as anonymous numbers.</p>
+<h2>5. Your rights</h2>
+<p>Because the app holds no information that identifies you, there is nothing on the developer's side to access, correct or delete for you. Your on-device data is under your control (see section 4). For ad-related data, use your phone's ad settings or the "Ad settings" option in the app, or contact Google as described in its privacy policy.</p>
+<h2>6. Children</h2>
+<p>The app does not knowingly collect personal information from children under 13 (or the minimum age in your country).</p>
+<h2>7. Contact</h2>
+<p>Privacy questions: <a href="mailto:kwanghyeon@kakao.com">kwanghyeon@kakao.com</a></p>
+<p>If this policy changes, the change will be announced on the store listing and on this page.</p>
+</main>
+</body>
+</html>
